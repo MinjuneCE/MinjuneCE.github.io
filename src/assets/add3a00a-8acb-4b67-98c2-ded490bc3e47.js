@@ -2373,7 +2373,7 @@ function App() {
           {page === total - 1 &&
           <footer className="footer">
             <div>© 2026 Kim Minjune · Built with React, Vanilla CSS, and a lot of espresso.</div>
-            <div>v.3.4.0 · last updated 2026.11.23</div>
+            <div>v.3.4.0 · last updated 2026.11.29</div>
           </footer>
           }
         </div>
