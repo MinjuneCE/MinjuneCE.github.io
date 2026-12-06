@@ -109,7 +109,7 @@ function Nav({ page, total }) {
 const HERO_HOOKS = {
   'case-study': '중앙영구 8서버 · 추가 인프라 0대',
   'ai-harness': 'Spec Kit 커스터마이징 · 공개 플러그인',
-  'ai-projects': '운영 오픈까지 간 에이전트 하네스',
+  'ai-projects': '기능 출시까지 활용한 에이전트 하네스',
 };
 
 // pf-front 배치 스위치: false로 바꾸면 2026-11-23 이전 배치로 돌아감
@@ -163,7 +163,7 @@ function Hero() {
             <span className="label">Role</span> <b>Backend · AI Harness · AX / FDE</b>
           </div>
           <div className="hero-slogan">
-            설계부터 운영까지 끝까지 책임지던 방식 그대로, AI를 현장의 업무에 붙이는 일을 준비합니다.
+            설계부터 운영까지 책임져 온 경험을 바탕으로, 현장 업무에 AI를 적용하는 일을 준비하고 있습니다.
             <div className="fx-hints">
               <a href="#ai-projects" className="case-hint">AI PROJECTS 07 → {HERO_HOOKS['ai-projects']}</a>
               <a href="#case-study" className="case-hint">CASE STUDY 05 → 중앙영구기록관리 8서버 자율 분산 딥다이브</a>
@@ -251,7 +251,7 @@ function Terminal() {
 function About() {
   const aside = FX_LAYOUT.aboutNowAside;
   // 넷째 문단(현재 일). 문장은 그대로, 놓는 자리만 스위치로 바꿈
-  const nowP = <p>2026년 10월부터는 글로벌 D2C 커머스(Shopify)의 <strong>풀스택 개발자</strong>로 스토어와 결제 · 물류 연동 모듈을 맡고 있고, 에이전트 하네스와 스펙 주도 개발(SDD)로 만든 첫 기능을 운영에 열었습니다. 공공 백엔드에서 쌓은 설계 · 운영 감각과 에이전트 하네스 경험을 묶어, 현업 가까이에서 문제를 풀고 AI로 일하는 방식을 바꾸는 <span className="kw">AX · FDE</span>를 준비합니다.</p>;
+  const nowP = <p>2026년 10월부터는 글로벌 D2C 커머스(Shopify)의 <strong>풀스택 개발자</strong>로 스토어와 결제 · 물류 연동 모듈을 맡고 있고, 에이전트 하네스와 스펙 주도 개발(SDD)로 만든 첫 기능을 실서비스에 배포했습니다. 공공 백엔드에서 쌓은 설계 · 운영 감각과 에이전트 하네스 경험을 묶어, 현업 가까이에서 문제를 풀고 AI로 일하는 방식을 바꾸는 <span className="kw">AX · FDE</span>를 준비합니다.</p>;
   return (
     <section id="about" className="about" data-screen-label={screenLabel('about')}>
       <div className="container">
@@ -264,7 +264,7 @@ function About() {
           <div className="about-cols" style={{ gridColumn: '1 / -1' }}>
             <div className="about-prose reveal d1">
               <p>3년간 5개 이상의 공공 도메인에서 백엔드 시스템을 설계하고 운영해왔습니다. <strong>처리 계층 8서버 분산</strong>(중앙영구기록관리시스템), <strong>10년 · 약 1억 건 전수 분석</strong>(전자기록 기계검수), <strong>12개 MSA 배포 환경</strong>(대구광역시교육청 AI 평가 플랫폼)을 거치며, 안정성과 정합성이 중요한 시스템을 eGovFrame부터 Spring Boot 기반 MSA·K-PaaS까지 폭넓게 다뤄왔습니다.</p>
-              <p>단순히 동작하는 코드보다 <span className="kw">변경에 강한 구조</span>를 만드는 데 관심이 많습니다. 공공 프로젝트는 전자정부프레임워크 표준(Spring MVC 계층형)을 따라야 하는 만큼, 그 제약 안에서 도메인 로직이 컨트롤러와 SQL로 흩어지지 않도록 <strong>서비스 계층의 책임을 나누는 데</strong> 집중했습니다.</p>
+              <p>단순히 동작하는 코드보다 <span className="kw">확장성 있는 구조</span>를 만드는 데 관심이 많습니다. 공공 프로젝트는 전자정부프레임워크 표준(Spring MVC 계층형)을 따라야 하는 만큼, 그 제약 안에서 도메인 로직이 컨트롤러와 SQL로 흩어지지 않도록 <strong>서비스 계층의 책임을 나누는 데</strong> 집중했습니다.</p>
               <p>제약이 다른 개인 프로젝트에서는 <strong>DDD · 헥사고날 · TDD · SDD</strong>를 직접 적용합니다. SDD는 <strong>Spec Kit을 커스터마이징</strong>해 현 업무에서도 제 작업 방식으로 씁니다. <span className="kw">Claude Code 기반 에이전틱 워크플로우</span>로 개발할 때, 스펙과 명확한 경계, 테스트가 곧 AI에 넘기는 명세이자 검증 장치이기 때문입니다.</p>
               {!aside && nowP}
             </div>
@@ -368,8 +368,8 @@ IPCX</h3>
           <div className="exp-company-desc">
             <p>글로벌 D2C 화장품 브랜드의 <strong>Shopify 스토어 개발 · 운영</strong>을 맡고 있습니다. 서드파티 앱 대신 자체 모듈(주문 취소 · 모니터링)을 개발해 AWS 환경에 배포하고 스토어와 연동하는 일, 해외 결제 대행(MoR) · 물류사(3PL)와의 주문 · 결제 · 출고 상태 연동을 담당합니다.</p>
             <p>팀이 운영 중인 시스템이라 코드부터 고치지 않고 <strong>에이전트 하네스부터 구성</strong>했습니다. 제 작업 방식은 <strong>Spec Kit을 커스터마이징한 스펙 주도 개발(SDD)</strong>입니다.</p>
-            <p>기존 시스템은 코드에서 스펙을 거꾸로 뽑아 파악했고, 실주문이 나갈 수 없는 로컬 검증 환경을 세웠습니다. 주문 취소 재설계안은 실험 브랜치에서 검증해 팀 개발 브랜치에 반영한 뒤 <strong>운영에 열었고</strong>, 지금은 모니터링 단계입니다. 운영 확인과 시험은 제가 직접 하고 에이전트는 대조를 맡습니다.</p>
-            <p>이어서 두 번째 기능을 같은 방식으로 운영에 냈고, 운영자용 모니터링 화면은 <strong>요청한 쪽과 요구사항을 정리하는 것부터</strong> SDD 설계와 구현을 거쳐 운영에 열었습니다. 구성과 원칙은 <a href="#ai-harness" className="fx-xref">06 AI HARNESS</a>, 과정은 <a href="#ai-projects" className="fx-xref">07 AI PROJECTS</a>에 정리했습니다.</p>
+            <p>기존 코드를 읽고 명세를 정리해 시스템을 파악했습니다. 로컬에는 실주문이 나가지 않는 검증 환경을 마련했습니다. 주문 취소 재설계안은 실험 브랜치에서 검증해 팀 개발 브랜치에 반영한 뒤 <strong>실서비스에 출시했고</strong>, 지금은 모니터링 중입니다. 운영 확인과 시험은 제가 직접 하고 에이전트는 대조를 맡습니다.</p>
+            <p>이어서 두 번째 기능도 같은 방식으로 실서비스에 배포했고, 운영자용 모니터링 화면은 <strong>요청자와 요구사항을 정리</strong>하고 SDD로 설계·구현한 뒤 직원에게 정식으로 공개했습니다. 구성과 원칙은 <a href="#ai-harness" className="fx-xref">06 AI HARNESS</a>, 과정은 <a href="#ai-projects" className="fx-xref">07 AI PROJECTS</a>에 정리했습니다.</p>
           </div>
         </div>
 
@@ -568,22 +568,22 @@ const CASE_TRACE = [
   {
     n: '01', t: '담당 배경 · 주어진 조건',
     body: [
-      '난이도가 높아 원래 **PL이 담당**하기로 분장됐던 다중화 task. PL이 프로젝트 중반 중도 하차하면서 PM이 재할당했고, 다중화를 직접 학습해 단독으로 맡음.',
+      '난이도가 높아 원래 **PL이 맡기로 했던** 다중화 과제. 프로젝트 중반에 PL이 하차해 PM이 과제를 재배정했고, 다중화를 직접 학습해 단독으로 맡음.',
       '**서버 8대는 이 사업에서 정한 수가 아님.** 다른 인프라 사업으로 이미 들어와 있던 서버 8대를 쓰는 것이 요구사항. 그래서 풀어야 할 문제는 몇 대가 필요하냐가 아니라, **있는 8대를 어떻게 나눠 쓰느냐**였음.',
     ],
   },
   {
     n: '02', t: '착수 후 드러난 제약',
     body: [
-      '사전 인터뷰 답변대로 **L4 스위치 도입을 전제**로 제안서·계획을 작성했으나, 착수 후 L4 도입 불가가 판명됨.',
-      '파일을 받는 **다중화 송수신 솔루션이 단일 서버에 종속**돼 있고 유지보수 인력도 없어 복제 불가. → 8대 서버 중 1대를 **단일 수신 게이트웨이(처리 겸)**로 두고 나머지로 처리를 다중화하는 구조가 강제됨.',
+      '사전 인터뷰를 바탕으로 **L4 스위치 도입을 전제**해 제안서와 계획서를 작성했으나, 착수 후 도입이 불가능하다는 사실을 확인함.',
+      '파일을 받는 **다중화 송수신 솔루션이 단일 서버에 종속**돼 있고 유지보수 인력도 없어 복제 불가. → 8대 서버 중 1대를 **단일 수신 게이트웨이(처리 겸)**로 두고 나머지 서버로 처리를 분산해야 했음.',
     ],
   },
   {
     n: '03', t: '설계 선택 ①: 공유 디렉토리 대신 DB 작업 큐',
     body: [
       '모든 서버가 공유 디렉토리를 폴링하며 파일을 집어가는 방식을 검토했으나 기각. ① 수신이 1서버 종속이라 대칭 수신+처리가 불가, ② **파일시스템엔 원자적 claim 수단이 없어** 파일이 몰리면 여러 워커가 같은 파일을 동시에 집는 것을 막기 어려움.',
-      '반면 메타데이터는 DB에 있어 **트랜잭션 락으로 원자적 claim이 가능**. 어쩔 수 없이가 아니라 더 우월한 claim 수단을 보고 **DB 작업 큐를 능동적으로 선택함**.',
+      '반면 메타데이터는 DB에 있어 **트랜잭션 락으로 원자적 claim이 가능**. 작업 선점에 더 적합하다고 판단해 **DB 작업 큐를 선택함**.',
     ],
   },
   {
@@ -598,14 +598,14 @@ const CASE_TRACE = [
     n: '05', t: '동시성 이슈: 데드락, 그리고 SKIP LOCKED',
     body: [
       '대상을 **10건씩 묶어 claim**하자 워커들이 경합하며 **데드락 발생**. 여러 행을 한 트랜잭션에서 잠글 때 일관된 `ORDER BY`가 없으면 락 획득 순서가 비결정적이 되어 **순환 대기**에 빠짐.',
-      '`ORDER BY` 통일로 순환 대기는 해소. 대신 8대가 전부 같은 앞쪽 행들에 줄을 서서 **락 대기로 한 줄이 됨**. **배치=1**은 순환 대기를 아예 없앤 대신 DB 왕복이 급증해 **처리량을 대가로 내줬음**.',
+      '`ORDER BY` 통일로 순환 대기는 해소. 서버 8대가 같은 앞쪽 행을 선점하려 하면서 **락 대기가 발생함**. **배치 크기를 1로** 줄이자 순환 대기는 해소됐지만, DB 왕복이 크게 늘어 **처리량이 감소함**.',
       '최종 해법은 `SELECT … FOR UPDATE SKIP LOCKED`. **잠긴 행은 건너뛰므로 정렬을 그대로 두고 배치를 키워도 기다릴 일이 생기지 않음.** SKIP LOCKED가 푼 건 데드락이 아니라, 데드락을 없앤 뒤에도 남는 대기임.',
     ],
   },
   {
     n: '06', t: '리소스 이슈: 커넥션 풀 사이징',
     body: [
-      '8서버 × 멀티스레드 워커의 동시 사용 주체 수가 풀 크기를 초과해 **커넥션 획득 실패 발생**. claim 트랜잭션은 이미 짧아 점유 시간이 아니라 **순수 동시성 사이징** 문제였음.',
+      '8서버 × 멀티스레드 워커의 동시 사용 주체 수가 풀 크기를 초과해 **커넥션 획득 실패 발생**. 작업 선점 트랜잭션은 이미 짧았고, **동시 접속 워커 수에 비해 커넥션 풀이 작았음**.',
       '인프라팀과 조율해 워커 동시성에 맞춰 풀을 증설함. **claim 트랜잭션이 짧아 커넥션을 오래 쥐고 있을 수가 없다는 것**이 진단 근거였고, 늘린 건 동시에 쓰는 주체 수에 맞춘 풀 크기임.',
     ],
   },
@@ -1247,9 +1247,9 @@ const HX_FLOW11 = [
   { n: '08', name: ['PR 전', '검증'], ag: ['채점 · 반증', 'diff 밖 신호'], hu: ['수정 범위', '언제 돌릴지'] },
   { n: '09', name: ['승인 PR', 'dev 반영'], ag: ['PR 준비', '머지 전 재확인'], hu: ['push · merge', '승인'] },
   { n: '10', name: ['실제 환경', '시험'], ag: ['증거 · 판정', '결함 인계'], hu: ['쓰기 범위', '화면 조작'], hot: true },
-  { n: '11', name: ['운영', '오픈'], ag: ['명령 · 기대값', '결과 대조'], hu: ['확인 · 시험', '배포 · 머지'] },
+  { n: '11', name: ['서비스', '출시'], ag: ['명령 · 기대값', '결과 대조'], hu: ['확인 · 시험', '배포 · 머지'] },
 ];
-const HX_FLOW11_ARIA = '분석부터 운영 오픈까지 11단계에서 에이전트가 한 일과 사람이 정한 일을 나눈 흐름. 7 · 10단계는 결함을 찾고 고치고 다시 시험하며 여러 번 돌고, 11단계 운영 오픈의 확인 · 시험 · 배포는 사람 손';
+const HX_FLOW11_ARIA = '분석부터 출시까지 11단계에서 에이전트가 수행한 일과 사람이 결정한 일을 구분함. 7·10단계에서 결함 발견, 수정, 재시험을 반복하고, 11단계에서는 사람이 직접 확인·시험·배포함';
 
 function HxLines({ x, y, lines, size, fill, gap = 14 }) {
   return lines.map((l, i) => <text key={i} x={x} y={y + i * gap} textAnchor="middle" fontFamily={HXM} fontSize={size} fill={fill}>{l}</text>);
@@ -1284,8 +1284,8 @@ function HxFlow11Wide({ act = null, onHover, onPick }) {
             {i < N - 1 && <line x1={x + W + 1} y1="65" x2={x + ST - 3} y2="65" stroke={HX_LINE} strokeWidth="1.2" markerEnd="url(#hxf11g)" />}
           </g>);
       })}
-      <text x={(cx(6) + cx(9)) / 2} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>7 · 10은 결함 고리로 여러 번 돎</text>
-      <text x={cx(10)} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>운영은 사람 손</text>
+      <text x={(cx(6) + cx(9)) / 2} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>7·10단계는 수정·재시험 반복</text>
+      <text x={cx(10)} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>담당자 직접 수행</text>
       <text x={VW - 24} y="256" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사람은 결정 · 승인 · 화면 조작 · 운영 확인</text>
     </svg>);
 }
@@ -1313,7 +1313,7 @@ function HxFlow11Narrow({ act = null, onPick }) {
             {i < N - 1 && <line x1="53" y1={y + 43} x2="53" y2={y + ST - 2} stroke={HX_LINE} strokeWidth="1.2" markerEnd="url(#hxf11ng)" />}
           </g>);
       })}
-      <text x="4" y={YE + 16} fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>7 · 10은 결함 고리로 여러 번 돎 · 11은 사람 손</text>
+      <text x="4" y={YE + 16} fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>7·10단계는 수정·재시험 반복 · 11단계는 담당자가 직접 수행</text>
       <text x="356" y={YE + 34} textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사람은 결정 · 승인 · 화면 조작 · 운영 확인</text>
     </svg>);
 }
@@ -2122,7 +2122,7 @@ function Skills() {
       <span className="cnt">{pad2(AI_SKILL.items.length)}</span>
     </div>
     <div className="ai-h">
-      Claude Code 기반 <em>에이전틱 워크플로우</em>를 직접 설계해 작업 규칙과 검증을 코드로 만들어 두고, 결과물이 매번 달라지지 않게 합니다.
+      Claude Code 기반 <em>에이전틱 워크플로우</em>를 직접 설계했습니다. 작업 규칙과 검증 절차를 코드로 정해 두어 결과물의 일관성을 유지합니다.
     </div>
     <SkillRows items={AI_SKILL.items} />
   </div>;
@@ -2224,7 +2224,7 @@ function Contact() {
           <div><span>FOCUS</span><b>Backend · AI Harness · AX / FDE</b></div>
           <div><span>RESPONSE</span><b>~ 24h</b></div>
         </div>
-        <p className="fx-colophon"><span>COLOPHON</span>이 사이트는 Claude Code 에이전트와 함께 만듦. 문장은 근거 등급을 매긴 사실 원장에서만 가져오고, 금지 표현 검사와 화면 확인을 거친 뒤 본인이 승인해 배포함.</p>
+        <p className="fx-colophon"><span>COLOPHON</span>이 사이트는 Claude Code 에이전트와 함께 만듦. 글에는 근거에 따라 등급을 매겨 둔 사실만 담음. 금지 표현과 실제 화면을 확인한 뒤 직접 승인하고 배포함.</p>
       </div>
     </section>);
 
