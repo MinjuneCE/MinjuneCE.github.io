@@ -137,7 +137,7 @@ function Hero() {
         <div className="hero-top">
           <div>Kim Minjune ®</div>
           <div>Backend Engineer → AX · FDE, Seoul, Republic of Korea</div>
-          <div>Portfolio · 2026.11</div>
+          <div>Portfolio · 2026.12</div>
         </div>
 
         <div className="hero-main">
@@ -369,7 +369,7 @@ IPCX</h3>
             <p>글로벌 D2C 화장품 브랜드의 <strong>Shopify 스토어 개발 · 운영</strong>을 맡고 있습니다. 서드파티 앱 대신 자체 모듈(주문 취소 · 모니터링)을 개발해 AWS 환경에 배포하고 스토어와 연동하는 일, 해외 결제 대행(MoR) · 물류사(3PL)와의 주문 · 결제 · 출고 상태 연동을 담당합니다.</p>
             <p>팀이 운영 중인 시스템이라 코드부터 고치지 않고 <strong>에이전트 하네스부터 구성</strong>했습니다. 제 작업 방식은 <strong>Spec Kit을 커스터마이징한 스펙 주도 개발(SDD)</strong>입니다.</p>
             <p>기존 시스템은 코드에서 스펙을 거꾸로 뽑아 파악했고, 실주문이 나갈 수 없는 로컬 검증 환경을 세웠습니다. 주문 취소 재설계안은 실험 브랜치에서 검증해 팀 개발 브랜치에 반영한 뒤 <strong>운영에 열었고</strong>, 지금은 모니터링 단계입니다. 운영 확인과 시험은 제가 직접 하고 에이전트는 대조를 맡습니다.</p>
-            <p>이어서 두 번째 기능을 같은 방식으로 운영에 냈고, 다음 기능은 <strong>요청한 쪽과 요구사항을 정리하는 것부터</strong> SDD 설계까지 진행하고 있습니다. 구성과 원칙은 <a href="#ai-harness" className="fx-xref">06 AI HARNESS</a>, 과정은 <a href="#ai-projects" className="fx-xref">07 AI PROJECTS</a>에 정리했습니다.</p>
+            <p>이어서 두 번째 기능을 같은 방식으로 운영에 냈고, 운영자용 모니터링 화면은 <strong>요청한 쪽과 요구사항을 정리하는 것부터</strong> SDD 설계와 구현을 거쳐 운영에 열었습니다. 구성과 원칙은 <a href="#ai-harness" className="fx-xref">06 AI HARNESS</a>, 과정은 <a href="#ai-projects" className="fx-xref">07 AI PROJECTS</a>에 정리했습니다.</p>
           </div>
         </div>
 
@@ -2373,7 +2373,7 @@ function App() {
           {page === total - 1 &&
           <footer className="footer">
             <div>© 2026 Kim Minjune · Built with React, Vanilla CSS, and a lot of espresso.</div>
-            <div>v.3.4.0 · last updated 2026.11.29</div>
+            <div>v.3.4.0 · last updated 2026.12.07</div>
           </footer>
           }
         </div>
