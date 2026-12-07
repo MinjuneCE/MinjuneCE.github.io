@@ -88,7 +88,7 @@ function Nav({ page, total }) {
           <span className="mark" />
           <span>Kim Minjune</span>
           <span className="sep">/</span>
-          <span className="role">Backend → AX · FDE</span>
+          <span className="role">Backend → AX · Product Engineer</span>
         </a>
         <div className="nav-links">
           {window.PORTFOLIO_DATA.NAV.map((n) =>
@@ -136,7 +136,7 @@ function Hero() {
       <div className="container hero-content">
         <div className="hero-top">
           <div>Kim Minjune ®</div>
-          <div>Backend Engineer → AX · FDE, Seoul, Republic of Korea</div>
+          <div>Backend Engineer → AX · Product Engineer, Seoul, Republic of Korea</div>
           <div>Portfolio · 2026.12</div>
         </div>
 
@@ -153,17 +153,17 @@ function Hero() {
             <h1 className="hero-headline">
               <span className="line"><span>Systems</span></span>
               <span className="line"><span>That Hold <span className="accent">Up.</span></span></span>
-              <span className="line"><span className="sub">김민준 · Kim Minjune · Backend → AX · FDE</span></span>
+              <span className="line"><span className="sub">김민준 · Kim Minjune · Backend → AX · Product Engineer</span></span>
             </h1>
           </div>
         </div>
 
         <div className="hero-mid">
           <div className="hero-role">
-            <span className="label">Role</span> <b>Backend · AI Harness · AX / FDE</b>
+            <span className="label">Role</span> <b>Backend · AI Harness · AX / Product Engineer</b>
           </div>
           <div className="hero-slogan">
-            설계부터 운영까지 책임져 온 경험을 바탕으로, 현장 업무에 AI를 적용하는 일을 준비하고 있습니다.
+            설계부터 운영까지 책임져 온 경험을 바탕으로, AI로 제품을 만들고 개선하는 일을 준비하고 있습니다.
             <div className="fx-hints">
               <a href="#ai-projects" className="case-hint">AI PROJECTS 07 → {HERO_HOOKS['ai-projects']}</a>
               <a href="#case-study" className="case-hint">CASE STUDY 05 → 중앙영구기록관리 8서버 자율 분산 딥다이브</a>
@@ -194,7 +194,7 @@ function Hero() {
 function Terminal() {
   const lines = [
   { type: 'cmd', text: 'whoami' },
-  { type: 'out', text: 'kim_minjune · Backend → AX · FDE' },
+  { type: 'out', text: 'kim_minjune · Backend → AX · Product Engineer' },
   { type: 'spacer' },
   { type: 'cmd', text: 'cat stack.txt' },
   { type: 'out', text: 'Java, Spring Boot, eGovFrame,' },
@@ -251,7 +251,7 @@ function Terminal() {
 function About() {
   const aside = FX_LAYOUT.aboutNowAside;
   // 넷째 문단(현재 일). 문장은 그대로, 놓는 자리만 스위치로 바꿈
-  const nowP = <p>2026년 10월부터는 글로벌 D2C 커머스(Shopify)의 <strong>풀스택 개발자</strong>로 스토어와 결제 · 물류 연동 모듈을 맡고 있고, 에이전트 하네스와 스펙 주도 개발(SDD)로 만든 첫 기능을 실서비스에 배포했습니다. 공공 백엔드에서 쌓은 설계 · 운영 감각과 에이전트 하네스 경험을 묶어, 현업 가까이에서 문제를 풀고 AI로 일하는 방식을 바꾸는 <span className="kw">AX · FDE</span>를 준비합니다.</p>;
+  const nowP = <p>2026년 10월부터는 글로벌 D2C 커머스(Shopify)의 <strong>풀스택 개발자</strong>로 스토어와 결제 · 물류 연동 모듈을 맡고 있고, 에이전트 하네스와 스펙 주도 개발(SDD)로 만든 첫 기능을 실서비스에 배포했습니다. 공공 백엔드에서 쌓은 설계 · 운영 경험과 에이전트 하네스 경험을 바탕으로, 요구사항 정의부터 출시까지 제품 단위로 책임지고 AI로 일하는 방식을 바꾸는 <span className="kw">AX · Product Engineer</span>를 준비합니다.</p>;
   return (
     <section id="about" className="about" data-screen-label={screenLabel('about')}>
       <div className="container">
@@ -264,8 +264,8 @@ function About() {
           <div className="about-cols" style={{ gridColumn: '1 / -1' }}>
             <div className="about-prose reveal d1">
               <p>3년간 5개 이상의 공공 도메인에서 백엔드 시스템을 설계하고 운영해왔습니다. <strong>처리 계층 8서버 분산</strong>(중앙영구기록관리시스템), <strong>10년 · 약 1억 건 전수 분석</strong>(전자기록 기계검수), <strong>12개 MSA 배포 환경</strong>(대구광역시교육청 AI 평가 플랫폼)을 거치며, 안정성과 정합성이 중요한 시스템을 eGovFrame부터 Spring Boot 기반 MSA·K-PaaS까지 폭넓게 다뤄왔습니다.</p>
-              <p>단순히 동작하는 코드보다 <span className="kw">확장성 있는 구조</span>를 만드는 데 관심이 많습니다. 공공 프로젝트는 전자정부프레임워크 표준(Spring MVC 계층형)을 따라야 하는 만큼, 그 제약 안에서 도메인 로직이 컨트롤러와 SQL로 흩어지지 않도록 <strong>서비스 계층의 책임을 나누는 데</strong> 집중했습니다.</p>
-              <p>제약이 다른 개인 프로젝트에서는 <strong>DDD · 헥사고날 · TDD · SDD</strong>를 직접 적용합니다. SDD는 <strong>Spec Kit을 커스터마이징</strong>해 현 업무에서도 제 작업 방식으로 씁니다. <span className="kw">Claude Code 기반 에이전틱 워크플로우</span>로 개발할 때, 스펙과 명확한 경계, 테스트가 곧 AI에 넘기는 명세이자 검증 장치이기 때문입니다.</p>
+              <p>단순히 동작하는 코드보다 <span className="kw">확장성 있는 구조</span>를 만드는 데 관심이 많습니다. 공공 프로젝트는 전자정부프레임워크 표준(Spring MVC 계층형)을 준수해야 하므로, 그 제약 안에서 도메인 로직이 컨트롤러와 SQL에 분산되지 않도록 <strong>서비스 계층의 책임 분리</strong>에 집중했습니다.</p>
+              <p>제약이 다른 개인 프로젝트에서는 <strong>DDD · 헥사고날 · TDD · SDD</strong>를 적용합니다. SDD는 <strong>Spec Kit을 커스터마이징</strong>해 쓰고, 현업에서도 하네스를 도메인에 맞게 적용 및 개선 중에 있습니다. <span className="kw">Claude Code 기반 에이전틱 워크플로우</span>로 개발할 때, 스펙과 명확한 경계, 테스트가 곧 AI에 넘기는 명세이자 검증 장치이기 때문입니다.</p>
               {!aside && nowP}
             </div>
             {aside ?
@@ -366,10 +366,10 @@ IPCX</h3>
             </div>
           </div>
           <div className="exp-company-desc">
-            <p>글로벌 D2C 화장품 브랜드의 <strong>Shopify 스토어 개발 · 운영</strong>을 맡고 있습니다. 서드파티 앱 대신 자체 모듈(주문 취소 · 모니터링)을 개발해 AWS 환경에 배포하고 스토어와 연동하는 일, 해외 결제 대행(MoR) · 물류사(3PL)와의 주문 · 결제 · 출고 상태 연동을 담당합니다.</p>
-            <p>팀이 운영 중인 시스템이라 코드부터 고치지 않고 <strong>에이전트 하네스부터 구성</strong>했습니다. 제 작업 방식은 <strong>Spec Kit을 커스터마이징한 스펙 주도 개발(SDD)</strong>입니다.</p>
-            <p>기존 코드를 읽고 명세를 정리해 시스템을 파악했습니다. 로컬에는 실주문이 나가지 않는 검증 환경을 마련했습니다. 주문 취소 재설계안은 실험 브랜치에서 검증해 팀 개발 브랜치에 반영한 뒤 <strong>실서비스에 출시했고</strong>, 지금은 모니터링 중입니다. 운영 확인과 시험은 제가 직접 하고 에이전트는 대조를 맡습니다.</p>
-            <p>이어서 두 번째 기능도 같은 방식으로 실서비스에 배포했고, 운영자용 모니터링 화면은 <strong>요청자와 요구사항을 정리</strong>하고 SDD로 설계·구현한 뒤 직원에게 정식으로 공개했습니다. 구성과 원칙은 <a href="#ai-harness" className="fx-xref">06 AI HARNESS</a>, 과정은 <a href="#ai-projects" className="fx-xref">07 AI PROJECTS</a>에 정리했습니다.</p>
+            <p>글로벌 D2C 화장품 브랜드의 <strong>Shopify 스토어 개발 · 운영</strong>을 맡고 있습니다. 서드파티 앱을 대체하는 자체 모듈(주문 취소 · 모니터링)의 개발 · AWS 배포 · 스토어 연동과, 해외 결제 대행(MoR) · 물류사(3PL)와의 주문 · 결제 · 출고 상태 연동을 담당하고 있습니다.</p>
+            <p>팀이 운영 중인 시스템이라 코드 수정에 앞서 <strong>에이전트 하네스를 먼저 구성</strong>했습니다. 작업 방식은 <strong>Spec Kit을 커스터마이징한 스펙 주도 개발(SDD)</strong>입니다.</p>
+            <p>기존 코드 분석과 명세 정리로 시스템을 파악했고, 로컬에는 실주문이 발생하지 않는 Sandbox 환경을 구축했습니다. 주문 취소 재설계안은 실험 브랜치에서 검증해 팀 개발 브랜치에 반영한 뒤 <strong>운영 환경에 Live 했고</strong>, 현재 모니터링 중입니다. 운영 환경 배포 및 테스트는 제가 직접 하고 에이전트는 실무 작업을 맡습니다.</p>
+            <p>이어서 두 번째 기능도 같은 방식으로 실서비스에 배포했고, 운영자용 모니터링 화면은 <strong>Customer와 Requirement를 정의</strong>하고 SDD 기반으로 설계 · 구현한 뒤 내부 사용자에게 Live 했습니다. 구성과 원칙은 <a href="#ai-harness" className="fx-xref">06 AI HARNESS</a>, 과정은 <a href="#ai-projects" className="fx-xref">07 AI PROJECTS</a>에 정리했습니다.</p>
           </div>
         </div>
 
@@ -384,9 +384,9 @@ Akiaka</h3>
             </div>
           </div>
           <div className="exp-company-desc">
-            <p>교육·행정·에너지·연구·국토 등 <strong>5개 이상 공공 도메인의 업무시스템</strong>(영구기록물·평가 플랫폼)을 맡아왔습니다. 사업에 따라 신규 구축을 하기도 했고, 기능개선이나 장기 유지보수를 맡기도 했습니다.</p>
-            <p>원래 난이도 때문에 PL이 맡기로 돼 있던 <strong>중앙영구기록관리시스템 다중화 과제를 넘겨받아, 분산 처리를 직접 공부해 혼자 설계하고 구현</strong>했습니다. 부서 연차사업 제안서 작성에도 참여했고, 리더로 승격했습니다.</p>
-            <p>요구사항을 설계로 구체화하는 일도 맡았습니다. 전자기록 기계검수 분석 사업에서는 <strong>RFP의 데이터 분석 요구를 전수 분석 설계로 구체화</strong>하고, 자동 검수를 어디까지 믿을지 기준을 제시했습니다.</p>
+            <p>교육·행정·에너지·연구·국토 등 <strong>5개 이상 공공 도메인의 업무시스템</strong>(영구기록물·평가 플랫폼)을 담당했습니다. 사업별로 신규 구축, 기능개선, 장기 유지보수를 수행했습니다.</p>
+            <p>난이도가 높아 PL에게 배정됐던 <strong>중앙영구기록관리시스템 다중화 과제를 인계받아, 분산 처리를 학습하며 설계 및 구현</strong>을 맡았습니다. 부서 연차사업 제안서 작성에도 참여했고, 리더로 승격했습니다.</p>
+            <p>요구사항을 설계로 구체화하는 역할도 수행했습니다. 전자기록 기계검수 분석 사업에서는 <strong>RFP의 데이터 분석 요구사항을 전수 분석으로 설계</strong>하고, 자동 검수의 적용 범위를 판단할 기준을 제시했습니다.</p>
           </div>
         </div>
 
@@ -410,7 +410,7 @@ Akiaka</h3>
           <div className="label">추가 활동</div>
           <ul>
             <li>부서 연차사업 제안서 작성 참여<span className="yr">2024 ~ 2026</span></li>
-            <li>공공 입찰 제안서 작성 경험<span className="yr">다수</span></li>
+            <li>공공 입찰 제안서 작성 참여<span className="yr">다수</span></li>
           </ul>
         </div>
       </div>
@@ -568,8 +568,8 @@ const CASE_TRACE = [
   {
     n: '01', t: '담당 배경 · 주어진 조건',
     body: [
-      '난이도가 높아 원래 **PL이 맡기로 했던** 다중화 과제. 프로젝트 중반에 PL이 하차해 PM이 과제를 재배정했고, 다중화를 직접 학습해 단독으로 맡음.',
-      '**서버 8대는 이 사업에서 정한 수가 아님.** 다른 인프라 사업으로 이미 들어와 있던 서버 8대를 쓰는 것이 요구사항. 그래서 풀어야 할 문제는 몇 대가 필요하냐가 아니라, **있는 8대를 어떻게 나눠 쓰느냐**였음.',
+      '난이도가 높아 **PL에게 배정됐던** 다중화 과제. 프로젝트 중반 PL 하차로 PM이 과제를 재배정했고, 분산 처리를 학습하며 단독으로 담당함.',
+      '**서버 8대는 이 사업에서 산정한 수가 아님.** 타 인프라 사업으로 이미 도입된 서버 8대를 활용하는 것이 요구사항. 따라서 과제는 필요한 서버 인프라 산출이 아닌 **주어진 8대의 분산 방식 설계**였음.',
     ],
   },
   {
@@ -582,61 +582,61 @@ const CASE_TRACE = [
   {
     n: '03', t: '설계 선택 ①: 공유 디렉토리 대신 DB 작업 큐',
     body: [
-      '모든 서버가 공유 디렉토리를 폴링하며 파일을 집어가는 방식을 검토했으나 기각. ① 수신이 1서버 종속이라 대칭 수신+처리가 불가, ② **파일시스템엔 원자적 claim 수단이 없어** 파일이 몰리면 여러 워커가 같은 파일을 동시에 집는 것을 막기 어려움.',
+      '모든 서버가 공유 디렉토리를 폴링하며 파일을 선점하는 방식을 검토했으나 기각. ① 수신이 1서버 종속이라 대칭 수신+처리가 불가, ② **파일시스템엔 원자적 claim 수단이 없어** 파일 집중 시 동일 파일의 중복 선점을 막기 어려움.',
       '반면 메타데이터는 DB에 있어 **트랜잭션 락으로 원자적 claim이 가능**. 작업 선점에 더 적합하다고 판단해 **DB 작업 큐를 선택함**.',
     ],
   },
   {
     n: '04', t: '설계 선택 ②: 중앙 분배(push)에서 자율 선점(pull)으로',
     body: [
-      '처음엔 중앙 분배자가 작업을 나눠주는 방식을 구상. 그러나 단순 시퀀셜(round-robin) 분배는 **파일 크기 편차로 일부 서버만 혹사**되는 부하 불균형(makespan 악화)이 걸림돌. 가용성이 아니라 부하분산 문제임.',
-      '다만 결정적이었던 건 부하가 아니라 **역할 고정**. 고객은 **인수:품질 서버 비율을 3:5 / 2:6 등으로 바꿔 쓰길** 원했는데, 분배자가 역할을 고정하는 구조로는 이 요구를 받을 수가 없었음. → 분배자를 두지 않고 **워커가 직접 선점하는 자율 할당(경쟁 소비자)**으로 전환함.',
-      '단, 각 서버의 인수/품질 역할은 **서버 설정값**이라 비율을 바꾸려면 그 서버 재기동 필요.',
+      '초기에는 중앙 분배자가 작업을 할당하는 방식을 구상. 그러나 단순 시퀀셜(round-robin) 분배는 **파일 크기 편차로 일부 서버에 부하가 집중**되는 불균형이 문제. 가용성이 아닌 부하분산 문제임.',
+      '결정적 요인은 부하가 아닌 **역할 고정**. 고객은 **인수:품질 서버 비율을 3:5 / 2:6 등으로 전환해 쓰길** 원했으나, 분배자가 역할을 고정하는 구조로는 이 요구를 수용할 수 없었음. → 분배자를 두지 않고 **워커가 직접 선점하는 자율 할당**으로 전환함.',
+      '단, 각 서버의 인수/품질 역할은 **서버 설정값**이라 비율 변경 시 해당 서버 재기동 필요.',
     ],
   },
   {
     n: '05', t: '동시성 이슈: 데드락, 그리고 SKIP LOCKED',
     body: [
       '대상을 **10건씩 묶어 claim**하자 워커들이 경합하며 **데드락 발생**. 여러 행을 한 트랜잭션에서 잠글 때 일관된 `ORDER BY`가 없으면 락 획득 순서가 비결정적이 되어 **순환 대기**에 빠짐.',
-      '`ORDER BY` 통일로 순환 대기는 해소. 서버 8대가 같은 앞쪽 행을 선점하려 하면서 **락 대기가 발생함**. **배치 크기를 1로** 줄이자 순환 대기는 해소됐지만, DB 왕복이 크게 늘어 **처리량이 감소함**.',
-      '최종 해법은 `SELECT … FOR UPDATE SKIP LOCKED`. **잠긴 행은 건너뛰므로 정렬을 그대로 두고 배치를 키워도 기다릴 일이 생기지 않음.** SKIP LOCKED가 푼 건 데드락이 아니라, 데드락을 없앤 뒤에도 남는 대기임.',
+      '**배치 크기를 1로** 줄이자 한 트랜잭션이 행 하나만 잠그게 되어 순환 대기는 해소됐지만, DB 왕복이 증가해 **처리량이 감소함**.',
+      '최종 해법은 `SELECT … FOR UPDATE SKIP LOCKED`. **잠긴 행은 건너뛰므로 배치를 다시 키워도 락 대기 · 순환 대기가 발생하지 않음.** 배치 축소는 처리량을 내준 중간 단계였고, SKIP LOCKED로 배치 크기와 처리량을 함께 회복함.',
     ],
   },
   {
     n: '06', t: '리소스 이슈: 커넥션 풀 사이징',
     body: [
       '8서버 × 멀티스레드 워커의 동시 사용 주체 수가 풀 크기를 초과해 **커넥션 획득 실패 발생**. 작업 선점 트랜잭션은 이미 짧았고, **동시 접속 워커 수에 비해 커넥션 풀이 작았음**.',
-      '인프라팀과 조율해 워커 동시성에 맞춰 풀을 증설함. **claim 트랜잭션이 짧아 커넥션을 오래 쥐고 있을 수가 없다는 것**이 진단 근거였고, 늘린 건 동시에 쓰는 주체 수에 맞춘 풀 크기임.',
+      '인프라팀과 조율해 워커 동시성에 맞춰 풀을 증설함. **claim 트랜잭션이 짧아 커넥션 장기 점유가 원인이 아니라는 것**이 판단 근거였고, 동시 사용 주체 수에 맞춰 풀 크기를 조정함.',
     ],
   },
   {
     n: '07', t: '실패 모드: soft / hard 구분',
     body: [
       '**Soft failure**(IO·변환·비즈니스 예외): `try-catch`로 상태를 `오류`로 마킹 + 로그 → 유지보수 조직 확인. 자동으로 동작함.',
-      '**Hard crash**(`kill -9`·OOM·전원·네트워크 단절): catch가 실행되지 않아 task가 `작업중`에 고착됨. claim 시 `worker_id`(서버 식별자)를 행에 기록해 두므로, 실시간 모니터링이 죽은 서버를 감지하면 그 식별자의 stuck 행을 **역추적해 수동 회수함**.',
-      '**리퍼(reaper)·lease 타임아웃은 의도적으로 미도입**. 무중단 자동복구가 불필요한 업무 특성임. 그 덕에 **멱등성도 현재는 비필수**. (자동 회수를 넣으면 "완료 후 마킹 전 크래시 → 이중 처리" 위험이 생겨, 그때는 처리-마킹 원자화나 멱등 처리가 필수가 됨.)',
+      '**Hard crash**(`kill -9`·OOM·전원·네트워크 단절): catch가 실행되지 않아 task가 `작업중`에 고착됨. claim 시 `worker_id`(서버 식별자)를 행에 기록해 두므로, 실시간 모니터링이 다운된 서버를 감지하면 그 식별자의 stuck 행을 **역추적해 수동 회수함**.',
+      '**리퍼(reaper)·lease 타임아웃은 의도적으로 미도입**. 무중단 자동복구가 불필요한 업무 특성임. 그 덕에 **멱등성도 현재는 비필수**.',
     ],
   },
   {
-    n: '08', t: '결과와 수용한 대가',
+    n: '08', t: '결과와 남은 제약사항',
     body: [
-      '**택한 것**: 새로 들인 인프라 0대로 처리 계층 8대를 나눔. 나눠주는 서버가 없어 워커를 늘려도 조정 로직 수정 불필요, 인수:품질 비율은 서버 설정값으로 바꿀 수 있음.',
-      '**포기한 것**: 수신 게이트웨이는 솔루션 제약 때문에 끝까지 1대. 역할 pin은 설정값이라 바꾸려면 그 서버 재기동 필요. hard crash로 멈춘 작업은 `worker_id`를 역추적해 **수동으로 회수**. 자동 리퍼·lease 타임아웃과 멱등성은 미도입 : 무중단 자동복구가 불필요한 업무 특성이라 복잡도를 안 늘리는 쪽을 택함.',
+      '**확보한 것**: 추가 인프라 0대로 처리 계층 8대를 나눔. 분배자가 없어 워커를 늘려도 조정 로직 수정 불필요, 인수:품질 비율은 서버 설정값으로 바꿀 수 있음.',
+      '**남은 제약사항**: 수신 게이트웨이는 솔루션 제약으로 1대 유지. 역할 지정은 설정값이라 변경 시 해당 서버 재기동 필요. hard crash로 중단된 작업은 `worker_id`를 역추적해 **수동으로 회수**. 자동 리퍼·lease 타임아웃과 멱등성은 미도입 : 무중단 자동복구가 불필요한 업무 특성이라 복잡도를 늘리지 않는 방향을 선택함.',
     ],
   },
 ];
 
 const CASE_QA = [
-  { q: '같은 작업을 두 워커가 동시에 잡지 않나?', a: '`SELECT … FOR UPDATE SKIP LOCKED`로 행을 잠근 뒤, 같은 트랜잭션에서 상태를 `작업중`으로 바꾸고 커밋하는 **원자적 claim**임. 커밋 전까지 다른 트랜잭션은 그 행을 잠글 수 없고, 이미 잠긴 행은 **건너뛰므로** 두 워커가 같은 작업을 잡는 경우가 생길 수 없음. 통합 테스트에서도 재현되지 않았음.' },
-  { q: '부하는 어떻게 고르게 분산되나?', a: '분배자가 미리 나눠주는 push가 아니라 **워커가 끝나는 대로 다음 작업을 가져가는 pull(경쟁 소비자)**이라, 파일 크기 편차가 있어도 빠른 워커가 더 처리함. **미리 나눠놓고 한쪽만 밀리는 makespan 문제가 생기지 않음.**' },
-  { q: '워커가 처리 도중 죽으면 그 작업은?', a: 'hard crash는 `catch`가 돌지 않아 행이 `작업중`에 고착됨. 모니터링이 서버 다운을 감지하면, claim 시 기록한 `worker_id`로 그 서버의 stuck 행을 **역추적**해 **수동 회수함**. 자동 리퍼는 무중단 복구가 불필요해 미도입.' },
-  { q: 'DB·수신이 단일인데 완전한 HA인가?', a: '아님. **처리 계층은 8서버로 나눴지만** 수신 게이트웨이는 솔루션 제약상 **단일(SPOF)**이고 작업 큐 DB도 공유 자원임. 주어진 제약 안에서 **한 대가 멈춰도 나머지가 계속 작업을 집어가고, 워커를 늘릴 수 있게** 만든 것까지가 이 설계의 범위.' },
-  { q: '배치를 줄였다 다시 키운 이유는?', a: '배치 10 → **데드락**(락 순서 비결정) → 배치 1 → 데드락은 풀렸으나 **DB 왕복↑로 처리량↓** → `SKIP LOCKED`로 **배치 복원**해 처리량까지 회복함. 줄인 게 해법이 아니라 SKIP LOCKED가 최종 해법임.' },
+  { q: '같은 작업을 두 워커가 동시에 선점하지 않나?', a: '`SELECT … FOR UPDATE SKIP LOCKED`로 행을 잠근 뒤, 같은 트랜잭션에서 상태를 `작업중`으로 바꾸고 커밋하는 **원자적 claim**임. 커밋 전까지 다른 트랜잭션은 그 행을 잠글 수 없고, 이미 잠긴 행은 **건너뛰므로** 두 워커가 같은 작업을 선점하는 경우가 생길 수 없음. 통합 테스트에서도 재현되지 않았음.' },
+  { q: '부하는 어떻게 고르게 분산되나?', a: '분배자가 미리 나눠주는 push가 아닌 **워커가 끝나는 대로 다음 작업을 가져가는 pull**이라, 파일 크기 편차가 있어도 처리가 빠른 워커가 더 많이 처리함. **사전 분배로 특정 서버만 지연되는 문제가 발생하지 않음.**' },
+  { q: '워커가 처리 도중 다운되면 그 작업은?', a: 'hard crash는 `catch`가 실행되지 않아 행이 `작업중`에 고착됨. 모니터링이 서버 다운을 감지하면, claim 시 기록한 `worker_id`로 그 서버의 stuck 행을 **역추적**해 **수동 회수함**. 자동 리퍼는 무중단 복구가 불필요해 미도입.' },
+  { q: 'DB·수신이 단일인데 완전한 HA인가?', a: '아님. **처리 계층은 8서버로 나눴지만** 수신 게이트웨이는 솔루션 제약상 **단일(SPOF)**이고 작업 큐 DB도 공유 자원임. 주어진 제약 안에서 **한 대가 중단돼도 나머지가 계속 작업을 선점하고, 워커를 증설할 수 있게** 한 것까지가 이 설계의 범위.' },
+  { q: '배치를 줄였다 다시 키운 이유는?', a: '배치 10 → **데드락**(락 순서 비결정) → 배치 1 → 데드락은 풀렸으나 **DB 왕복↑로 처리량↓** → `SKIP LOCKED`로 **배치 복원**해 처리량까지 회복함. 최종 해법은 배치 축소가 아닌 SKIP LOCKED임.' },
   { q: '멱등성은 보장하나?', a: '자동 재처리가 없어 **현재는 비필수**. 자동 회수를 도입하면 "완료 후 마킹 전 크래시 → 이중 처리" 위험이 생기므로, 그때는 **처리-마킹 원자화 또는 멱등 처리**가 필수로 전환됨.' },
 ];
 
 const CASE_SQL = `<!-- JobQueueMapper.xml · Oracle · MyBatis -->
-<!-- 설명용으로 다시 쓴 코드 (실제 납품 소스 아님) -->
+<!-- 설명용 재작성 코드 (실제 납품 소스 아님) -->
 
 <!-- ① 선점: 잠긴 행은 건너뛰고 대기 상태인 작업만 잡는다 -->
 <select id="selectClaimable" resultType="Job">
@@ -657,7 +657,7 @@ const CASE_SQL = `<!-- JobQueueMapper.xml · Oracle · MyBatis -->
    <foreach collection="ids" item="id" open="(" separator="," close=")">#{id}</foreach>
 </update>`;
 
-const CASE_JAVA = `// JobWorker · 설명용으로 다시 쓴 코드 (실제 납품 소스 아님)
+const CASE_JAVA = `// JobWorker · 설명용 재작성 코드 (실제 납품 소스 아님)
 // 폴링은 기존 단일서버 방식 유지 (무한 루프 + sleep)
 while (running) {
     try {
@@ -747,7 +747,7 @@ function CaseDiagram() {
             <text x={x + 49} y="344" textAnchor="middle" fontFamily="ui-monospace, monospace" fontSize="9" fill="#777">멀티스레드</text>
           </g>);
       })}
-      <text x="480" y="386" textAnchor="middle" fontFamily="ui-monospace, monospace" fontSize="10.5" fill="#888">8 워커 서버 · 분배자 없음 (경쟁 소비자 / self-claiming)</text>
+      <text x="480" y="386" textAnchor="middle" fontFamily="ui-monospace, monospace" fontSize="10.5" fill="#888">8 워커 서버 · 분배자 없음</text>
     </svg>);
 }
 
@@ -823,11 +823,11 @@ function CaseStudy() {
           <div className="case-cat">Distributed System · Deep Dive · 행정안전부 사업 (2024)</div>
           <h3>중앙영구기록관리시스템 다중화</h3>
           <p className="case-lead">
-            L4 없는 서버 8대에서 <strong>처리 계층</strong>을 나누려고, 분배자 없이 워커가 작업을 직접 집어가는 <strong>경쟁 소비자</strong> 구조를 고르기까지의 과정.
+            L4 없는 서버 8대에서 <strong>처리 계층</strong>을 분산하기 위해, 분배자 없이 워커가 작업을 직접 선점하는 <strong>경쟁 소비자</strong> 구조를 채택하기까지의 과정.
           </p>
           <div className="case-meta">
             <div><span className="k">Role</span><span className="v">다중화 과제 단독 담당 : 작업 큐 스키마 · claim 쿼리 · 워커 루프 · 실패 모드 정책</span></div>
-            <div><span className="k">Scale</span><span className="v">8서버 · 새 인프라 0대</span></div>
+            <div><span className="k">Scale</span><span className="v">8서버 · 추가 인프라 0대</span></div>
             <div><span className="k">Core</span><span className="v">SELECT … FOR UPDATE SKIP LOCKED</span></div>
             <div><span className="k">Stack</span><span className="v">Java · Spring · eGovFrame · Oracle · MyBatis</span></div>
           </div>
@@ -854,14 +854,14 @@ function CaseStudy() {
 
         <CaseLabel i={2} />
         <div className="case-code reveal">
-          <div className="cbar">JobQueueMapper.xml · Oracle · MyBatis · 설명용으로 다시 쓴 코드</div>
+          <div className="cbar">JobQueueMapper.xml · Oracle · MyBatis · 설명용 재작성 코드</div>
           <pre>{CASE_SQL}</pre>
         </div>
         <div className="case-code reveal">
-          <div className="cbar">JobWorker.java · 짧은 claim 트랜잭션 · 설명용으로 다시 쓴 코드</div>
+          <div className="cbar">JobWorker.java · 짧은 claim 트랜잭션 · 설명용 재작성 코드</div>
           <pre>{CASE_JAVA}</pre>
         </div>
-        <p className="case-note-inline">* 위 두 스니펫은 실제 납품 소스가 아니라 핵심 흐름(선점 → 상태 전이 → 커밋)을 보이려고 다시 쓴 코드. 상태는 코드값으로 운영되며 named 파라미터로 주입함. 한 번에 몇 건을 집을지 제한하는 구문은 흐름을 가리지 않도록 뺐음.</p>
+        <p className="case-note-inline">* 위 두 스니펫은 실제 납품 소스가 아닌 핵심 흐름(선점 → 상태 전이 → 커밋)을 보이기 위해 재작성한 코드. 상태는 코드값으로 운영되며 named 파라미터로 주입함. 한 번에 몇 건을 집을지 제한하는 구문은 흐름을 가리지 않도록 생략함.</p>
 
         <CaseLabel i={3} />
         <div className="case-qa-grid">
@@ -1000,7 +1000,7 @@ function HxAgentFanDiagram() {
   return (
     <svg viewBox="0 26 960 393" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="판정 1건에 검증 에이전트 53개와 독립 감사 7개를 투입해 치명 결함 0으로 수렴">
       <HxArrows id="hxf" />
-      <text x="24" y="44" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE} letterSpacing="0.1em">판정 1건 (셋업 승격) · 사람은 기준만 정하고 판정은 위임</text>
+      <text x="24" y="44" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE} letterSpacing="0.1em">판정 1건 (셋업 승격) · 사용자는 기준만 정하고 판정은 위임</text>
 
       <text x="24" y="112" fontFamily={HXM} fontSize={HX_FS_HERO} fill={HX_INK}>53</text>
       <text x="24" y="140" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_MUTE}>검증 에이전트 · 병렬 스폰</text>
@@ -1025,7 +1025,7 @@ function HxAgentFanDiagram() {
       <text x="482" y="364" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_NUM} fill={HX_AC}>0</text>
 
       <line x1="24" y1="386" x2="936" y2="386" stroke={HX_RULE} strokeWidth="1" />
-      <text x="936" y="408" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>통과 선언이 아니라 반증 시도의 결과</text>
+      <text x="936" y="408" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>통과 선언이 아닌 반증 시도의 결과</text>
     </svg>);
 }
 
@@ -1033,12 +1033,12 @@ function HxAgentFanDiagram() {
 function HxBottleneckDiagram() {
   const S = [
     { at: '코드', sym: '처리량 · 결함', fix: 'hook 게이트', how: '편집마다 ruff + pytest' },
-    { at: '사람', sym: '세부 판단 승인', fix: '에이전트 교차 검증 위임', how: '검증 53 + 독립 감사 7' },
+    { at: '사용자', sym: '세부 판단 승인', fix: '에이전트 교차 검증 위임', how: '검증 53 + 독립 감사 7' },
     { at: '토큰', sym: '주간 예산 소진', fix: 'Skill화', how: '반복 기준 패키징' },
     { at: '인지', sym: '세션 분산', fix: '모니터링 2화면', how: '작업판 · 운영판' },
   ];
   return (
-    <svg viewBox="0 54 960 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="병목이 코드 사람 토큰 인지로 옮겨간 4단계와 각 단계의 해법">
+    <svg viewBox="0 54 960 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="병목이 코드 사용자 토큰 인지로 옮겨간 4단계와 각 단계의 해법">
       <HxArrows id="hxb" />
       {S.map((s, i) => {
         const x = 24 + i * 238;
@@ -1053,7 +1053,7 @@ function HxBottleneckDiagram() {
           </g>);
       })}
       <line x1="24" y1="220" x2="936" y2="220" stroke={HX_RULE} strokeWidth="1" />
-      <text x="24" y="252" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_MUTE}>해법은 더 빨리 만드는 것이 아니라 문제를 다시 정의하고 층위를 다시 긋는 것</text>
+      <text x="24" y="252" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_MUTE}>해법은 속도 향상이 아닌 문제 재정의와 역할 범위 재설정</text>
       <text x="936" y="252" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>구현 → 문제 정의 · 설계</text>
     </svg>);
 }
@@ -1091,7 +1091,7 @@ function HxAgentTeamDiagram() {
     </svg>);
 }
 
-/* 07 · 커머스 경계: 위는 실제 운영 경로, 아래는 에이전트가 도는 로컬 검증 경로. 두 줄 사이 화살표 0개가 메시지 */
+/* 07 · 커머스 경계: 위는 실제 운영 경로, 아래는 에이전트가 실행되는 로컬 검증 경로. 두 줄 사이 화살표 0개가 메시지 */
 function HxBiArrows({ id }) {
   return (
     <defs>
@@ -1110,7 +1110,7 @@ function HxBox({ x, y, w, h, lines, ac, dash, sub }) {
     </g>);
 }
 
-const HX_COMMERCE_ARIA = '운영 중인 커머스의 실제 경로(고객, 테마, 고객 계정 확장 앱, 주문 취소 백엔드, Shopify, 결제 대행, 3PL)와 에이전트가 도는 로컬 검증 경로(쓰기 차단 브라우저, 개발 테마, 계약 대조, 로컬 백엔드, Shopify 스텁) 사이를 쓰기 차단, 스텁 인증서, 카나리로 끊은 구조';
+const HX_COMMERCE_ARIA = '운영 중인 커머스의 실제 경로(고객, 테마, 고객 계정 확장 앱, 주문 취소 백엔드, Shopify, 결제 대행, 3PL)와 에이전트가 실행되는 로컬 검증 경로(쓰기 차단 브라우저, 개발 테마, 계약 대조, 로컬 백엔드, Shopify 스텁) 사이를 쓰기 차단, 스텁 인증서, 카나리로 끊은 구조';
 const HX_COMMERCE_MARKS = [
   ['ⓐ', '쓰기 차단: 결제 경로 · 결제 도메인 · 장바구니 외 쓰기 거부'],
   ['ⓑ', '계약 양쪽 대조 · 변이 트리로 검사기 확인'],
@@ -1140,7 +1140,7 @@ function HxCommerceWide() {
 
       {/* 외부: 진실을 쥔 쪽 */}
       <rect x="716" y="30" width="220" height="118" rx="6" fill="#ffffff" stroke={HX_RULE} strokeWidth="1" />
-      <text x="732" y="48" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE} letterSpacing="0.1em">외부 · 진실을 쥔 쪽</text>
+      <text x="732" y="48" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE} letterSpacing="0.1em">외부 · 기준 시스템</text>
       <rect x="732" y="58" width="188" height="28" rx="3" fill="#ffffff" stroke={HX_LINE} strokeDasharray="5 4" />
       <text x="744" y="77" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_INK}>결제 대행 (MoR)</text>
       <text x="910" y="76" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>결제 상태</text>
@@ -1180,7 +1180,7 @@ function HxCommerceWide() {
       <line x1="859" y1="304" x2="859" y2="286" stroke={HX_AC} strokeWidth="1.3" markerEnd={a} />
       <text x="850" y="302" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>카나리 먼저</text>
 
-      <text x="936" y="336" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>지시문이 아니라 구조로 끊은 경계</text>
+      <text x="936" y="336" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>지시문이 아닌 구조로 분리한 경계</text>
     </svg>);
 }
 
@@ -1230,26 +1230,26 @@ function HxCommerceNarrow() {
       <line x1="150" y1="571" x2="190" y2="571" stroke={HX_AC} strokeWidth="1.3" markerEnd={a} />
       <text x="140" y="575" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>카나리 먼저</text>
 
-      <text x="356" y="626" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>지시문이 아니라 구조로 끊은 경계</text>
+      <text x="356" y="626" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>지시문이 아닌 구조로 분리한 경계</text>
     </svg>);
 }
 
-/* 07 · 11단계 흐름: 위 띠는 에이전트가 넓히고, 아래 띠는 사람이 좁힘.
-   7 · 10은 결함 고리(시험이 찾고 구현이 고치고 시험이 다시 확인)라 강조, 11은 사람 손으로 한 운영 오픈 */
+/* 07 · 11단계 흐름: 위 띠는 에이전트가 넓히고, 아래 띠는 사용자가 좁힘.
+   7 · 10은 결함 고리(테스트가 찾고 구현이 고치고 테스트가 다시 확인)라 강조, 11은 사용자 손으로 한 운영 오픈 */
 const HX_FLOW11 = [
-  { n: '01', name: ['분석'], ag: ['레포별 구조', '결함 후보'], hu: ['아직', '고치지 않음'] },
+  { n: '01', name: ['분석'], ag: ['레포별 구조', '결함 후보'], hu: ['아직', '수정하지 않음'] },
   { n: '02', name: ['역방향', 'SDD'], ag: ['코드에서', '스펙 추출'], hu: ['형식 · 빈틈', '판단'] },
   { n: '03', name: ['질문', '분류'], ag: ['문서 · 코드로', '재판정'], hu: ['관리 화면', '확인 · 결정'] },
   { n: '04', name: ['계약 우선', '루프'], ag: ['스텁 · 계약', '변이 트리'], hu: ['스텁만', '실취소 금지'] },
   { n: '05', name: ['독립', '시나리오'], ag: ['시나리오', '판정기 · 요청'], hu: ['범위 · 정책', '독립성 규칙'] },
-  { n: '06', name: ['설계 검증', '판마다 1회'], ag: ['관점별 판정', '다른 모델 반증'], hu: ['추천안 결정', '재검증 안 함'] },
+  { n: '06', name: ['설계 검증', '버전당 1회'], ag: ['관점별 판정', '다른 모델 반증'], hu: ['추천안 결정', '재검증 안 함'] },
   { n: '07', name: ['구현'], ag: ['단계별 구현', '결함 수정'], hu: ['브랜치 · 컨벤션', '구현 중 결정'], hot: true },
-  { n: '08', name: ['PR 전', '검증'], ag: ['채점 · 반증', 'diff 밖 신호'], hu: ['수정 범위', '언제 돌릴지'] },
+  { n: '08', name: ['PR 전', '검증'], ag: ['채점 · 반증', 'diff 밖 신호'], hu: ['수정 범위', '실행 시점'] },
   { n: '09', name: ['승인 PR', 'dev 반영'], ag: ['PR 준비', '머지 전 재확인'], hu: ['push · merge', '승인'] },
-  { n: '10', name: ['실제 환경', '시험'], ag: ['증거 · 판정', '결함 인계'], hu: ['쓰기 범위', '화면 조작'], hot: true },
-  { n: '11', name: ['서비스', '출시'], ag: ['명령 · 기대값', '결과 대조'], hu: ['확인 · 시험', '배포 · 머지'] },
+  { n: '10', name: ['실제 환경', '테스트'], ag: ['증거 · 판정', '결함 인계'], hu: ['쓰기 범위', '화면 조작'], hot: true },
+  { n: '11', name: ['서비스', '출시'], ag: ['명령 · 기대값', '결과 대조'], hu: ['확인 · 테스트', '배포 · 머지'] },
 ];
-const HX_FLOW11_ARIA = '분석부터 출시까지 11단계에서 에이전트가 수행한 일과 사람이 결정한 일을 구분함. 7·10단계에서 결함 발견, 수정, 재시험을 반복하고, 11단계에서는 사람이 직접 확인·시험·배포함';
+const HX_FLOW11_ARIA = '분석부터 출시까지 11단계에서 에이전트가 수행한 일과 사용자가 결정한 일을 구분함. 7·10단계에서 결함 발견, 수정, 재테스트를 반복하고, 11단계에서는 사용자가 직접 확인·테스트·배포함';
 
 function HxLines({ x, y, lines, size, fill, gap = 14 }) {
   return lines.map((l, i) => <text key={i} x={x} y={y + i * gap} textAnchor="middle" fontFamily={HXM} fontSize={size} fill={fill}>{l}</text>);
@@ -1266,7 +1266,7 @@ function HxFlow11Wide({ act = null, onHover, onPick }) {
       <text x="24" y="120" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_INK}>에이전트</text>
       <text x="24" y="136" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>넓힘</text>
       <rect x="16" y="166" width={VW - 40} height="46" rx="6" fill={HX_ACS} fillOpacity="0.4" stroke={HX_AC} strokeWidth="1" />
-      <text x="24" y="186" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사람</text>
+      <text x="24" y="186" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사용자</text>
       <text x="24" y="202" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>좁힘</text>
       <path d={`M${cx(9)},40 C${cx(9)},18 ${cx(6)},18 ${cx(6)},38`} fill="none" stroke={HX_AC} strokeWidth="1" markerEnd="url(#hxf11a)" />
       {HX_FLOW11.map((s, i) => {
@@ -1284,9 +1284,9 @@ function HxFlow11Wide({ act = null, onHover, onPick }) {
             {i < N - 1 && <line x1={x + W + 1} y1="65" x2={x + ST - 3} y2="65" stroke={HX_LINE} strokeWidth="1.2" markerEnd="url(#hxf11g)" />}
           </g>);
       })}
-      <text x={(cx(6) + cx(9)) / 2} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>7·10단계는 수정·재시험 반복</text>
-      <text x={cx(10)} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>담당자 직접 수행</text>
-      <text x={VW - 24} y="256" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사람은 결정 · 승인 · 화면 조작 · 운영 확인</text>
+      <text x={(cx(6) + cx(9)) / 2} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>7·10단계는 수정·재테스트 반복</text>
+      <text x={cx(10)} y="230" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_AC}>사용자 직접 수행</text>
+      <text x={VW - 24} y="256" textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사용자는 결정 · 승인 · 화면 조작 · 운영 배포 · 테스트</text>
     </svg>);
 }
 
@@ -1296,7 +1296,7 @@ function HxFlow11Narrow({ act = null, onPick }) {
     <svg className="hx-narrow" viewBox={`0 0 360 ${YE + 40}`} xmlns="http://www.w3.org/2000/svg" role="img" aria-label={HX_FLOW11_ARIA}>
       <HxArrows id="hxf11n" />
       <text x="170" y="34" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_INK}>에이전트 · 넓힘</text>
-      <text x="296" y="34" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사람 · 좁힘</text>
+      <text x="296" y="34" textAnchor="middle" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사용자 · 좁힘</text>
       <rect x="236" y="42" width="120" height={N * ST + 4} rx="6" fill={HX_ACS} fillOpacity="0.4" stroke={HX_AC} strokeWidth="1" />
       {HX_FLOW11.map((s, i) => {
         const y = Y0 + i * ST;
@@ -1313,8 +1313,8 @@ function HxFlow11Narrow({ act = null, onPick }) {
             {i < N - 1 && <line x1="53" y1={y + 43} x2="53" y2={y + ST - 2} stroke={HX_LINE} strokeWidth="1.2" markerEnd="url(#hxf11ng)" />}
           </g>);
       })}
-      <text x="4" y={YE + 16} fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>7·10단계는 수정·재시험 반복 · 11단계는 담당자가 직접 수행</text>
-      <text x="356" y={YE + 34} textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사람은 결정 · 승인 · 화면 조작 · 운영 확인</text>
+      <text x="4" y={YE + 16} fontFamily={HXM} fontSize={HX_FS_MICRO} fill={HX_MUTE}>7·10단계는 수정·재테스트 반복 · 11단계는 사용자가 직접 수행</text>
+      <text x="356" y={YE + 34} textAnchor="end" fontFamily={HXM} fontSize={HX_FS_LABEL} fill={HX_AC}>사용자는 결정 · 승인 · 화면 조작 · 운영 배포 · 테스트</text>
     </svg>);
 }
 
@@ -1344,7 +1344,7 @@ function HxFlow11Diagram() {
           <React.Fragment>
             <div className="st"><span className="k">{s.n}</span><span className="v">{lines(s.name)}</span></div>
             <div className="ag"><span className="k">에이전트</span><span className="v">{lines(s.ag)}</span></div>
-            <div className="hu"><span className="k">사람</span><span className="v">{lines(s.hu)}</span></div>
+            <div className="hu"><span className="k">사용자</span><span className="v">{lines(s.hu)}</span></div>
           </React.Fragment>
           }
         </div>
@@ -2221,7 +2221,7 @@ function Contact() {
         <div className="contact-meta">
           <div><span>BASED IN</span><b>Seoul, KR</b></div>
           <div><span>AVAILABILITY</span><b>Open to opportunities</b></div>
-          <div><span>FOCUS</span><b>Backend · AI Harness · AX / FDE</b></div>
+          <div><span>FOCUS</span><b>Backend · AI Harness · AX / Product Engineer</b></div>
           <div><span>RESPONSE</span><b>~ 24h</b></div>
         </div>
         <p className="fx-colophon"><span>COLOPHON</span>이 사이트는 Claude Code 에이전트와 함께 만듦. 글에는 근거에 따라 등급을 매겨 둔 사실만 담음. 금지 표현과 실제 화면을 확인한 뒤 직접 승인하고 배포함.</p>
