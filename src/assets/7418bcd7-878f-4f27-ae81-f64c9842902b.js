@@ -256,7 +256,7 @@ const AI_TIMELINE = {
     repo: {
       ...HARNESS_JAMES,
       name: 'harness-james',
-      desc: '프로젝트에 묶이지 않은 범용 하네스(공개판). Claude Code 플러그인 5종 · 스킬 16 · 에이전트 7 · 훅 7 · mod 3. 설계 · 결정 · 승인은 본인, 구현은 Claude Code 에이전트와 함께',
+      desc: '프로젝트에 묶이지 않은 범용 하네스(공개판). Claude Code 플러그인 5종 · 스킬 16 · 에이전트 7 · 훅 8 · mod 3. 설계 · 결정 · 승인은 본인, 구현은 Claude Code 에이전트와 함께',
     },
   },
   hint: '카드를 누르면 상세: 도입 이유 · 동작 구조 · 적용처별 사용',
